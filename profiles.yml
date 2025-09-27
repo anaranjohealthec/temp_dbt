@@ -1,15 +1,3 @@
-ansh_dbt_youtube:
-  outputs:
-    dev:
-      catalog: dbt_tutorial
-      host: dbc-78609d35-ab02.cloud.databricks.com
-      http_path: /sql/1.0/warehouses/5d297123ea3de9f3
-      schema: default
-      threads: 1
-      token: dapi3ff4bbe0b8c4a5885c038b1eb27142eb
-      type: databricks
-  target: dev
-
 #dbt_duckdb_test_proj:
 #  outputs:
 #    dev:
