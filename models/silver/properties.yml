@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: silver_order_line
+    config:
+      materialized: table
+    columns:
+      - name: id
+        data_tests:
+          - unique
+          - not_null
+  - name: silver_order
+    config:
+      materialized: table
+    columns:
+      - name: id
+        data_tests:
+          - unique
+          - not_null

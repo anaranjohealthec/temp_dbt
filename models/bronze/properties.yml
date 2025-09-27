@@ -1,0 +1,43 @@
+version: 2
+
+models:
+  - name: bronze_order_line
+    config:
+      materialized: table
+    columns:
+      - name: id
+        data_tests:
+          - unique
+          - not_null
+  - name: bronze_order
+    config:
+      materialized: table
+    columns:
+      - name: id
+        data_tests:
+          - unique
+          - not_null
+  - name: bronze_product_product
+    config:
+      materialized: table
+    columns:
+      - name: id
+        data_tests:
+          - unique
+          - not_null
+  - name: bronze_product_template
+    config:
+      materialized: table
+    columns:
+      - name: id
+        data_tests:
+          - unique
+          - not_null
+  - name: bronze_res_partner
+    config:
+      materialized: table
+    columns:
+      - name: id
+        data_tests:
+          - unique
+          - not_null

@@ -1,0 +1,41 @@
+ansh_dbt_youtube:
+  outputs:
+    dev:
+      catalog: dbt_tutorial
+      host: dbc-78609d35-ab02.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/5d297123ea3de9f3
+      schema: default
+      threads: 1
+      token: dapi3ff4bbe0b8c4a5885c038b1eb27142eb
+      type: databricks
+  target: dev
+
+#dbt_duckdb_test_proj:
+#  outputs:
+#    dev:
+#      type: duckdb
+#      path: dev.duckdb
+#      threads: 1
+#    prod:
+#      type: duckdb
+#      path: prod.duckdb
+#      threads: 4
+#
+#  target: dev
+
+dbt_duckdb_test_proj:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: dev.duckdb
+      extensions:
+        - httpfs
+        - parquet
+      settings:
+        s3_region: us-east-1
+        s3_access_key_id: AKIA2S2Y4PDRAY3WBHWZ
+        s3_secret_access_key: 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
+        #s3_access_key_id: "{{ env_var('AWS_ACCESS_KEY_ID') }}"
+        #s3_secret_access_key: "{{ env_var('AWS_SECRET_ACCESS_KEY') }}"
+        #s3_region: "us-east-1"

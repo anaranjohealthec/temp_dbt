@@ -1,0 +1,13 @@
+
+    
+    
+    
+    create table "dev"."main"."defualt_code_map" ("default_code" text," business_unit" text)
+  ;
+    -- dbt seed --
+    
+          COPY "dev"."main"."defualt_code_map" FROM '/home/zapatinb/Documents/pers_repos/data/dbt_duckdb/dbt_duckdb_test_proj/seeds/defualt_code_map.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  

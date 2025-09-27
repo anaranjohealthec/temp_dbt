@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: lines
+    config:
+      materialized: table
+    columns:
+      - name: id
+        data_tests:
+          - unique
+          - not_null
